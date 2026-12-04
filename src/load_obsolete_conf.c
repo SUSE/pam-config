@@ -28,6 +28,7 @@
 #include <sys/types.h>
 
 #include "pam-config.h"
+#include "i18n.h"
 
 static void
 parse_option_unix2 (const char *file, const char *service,

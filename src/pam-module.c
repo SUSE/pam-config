@@ -21,13 +21,14 @@
 #include <config.h>
 #endif
 
-#include "pam-config.h"
-#include "pam-module.h"
-
 #include <ctype.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+
+#include "pam-config.h"
+#include "pam-module.h"
+#include "i18n.h"
 
 static void
 def_print_module_type (pam_module_t *this, write_type_t type)

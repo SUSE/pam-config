@@ -27,6 +27,7 @@
 
 #include "pam-config.h"
 #include "pam-module.h"
+#include "i18n.h"
 
 static int
 check_for_pam_module_path (const char *path, const char *name,

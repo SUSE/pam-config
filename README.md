@@ -9,14 +9,12 @@ add/adjust/remove other PAM modules and their options.
 ## Contributing
 
 ```bash
-sudo zypper install autoconf make gcc autogen gettext-tools
+sudo zypper install meson ninja gcc gettext-tools libeconf-devel docbook-xsl-stylesheets
 ```
 
 ```bash
 cd pam-config
-./autogen.sh
-./configure --help
-./configure --prefix=/tmp/pam-config
-make
+meson setup build --prefix=/tmp/pam-config
+meson compile -C build
 ```
 

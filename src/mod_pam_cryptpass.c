@@ -23,6 +23,7 @@
 #include <ctype.h>
 
 #include "pam-config.h"
+#include "i18n.h"
 
 /* These predicates define the place where to insert an entry in a service
  * file

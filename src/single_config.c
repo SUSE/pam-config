@@ -29,7 +29,7 @@
 #include <sys/types.h>
 
 #include "pam-config.h"
-
+#include "i18n.h"
 
 int
 load_single_config (const char *config_name, config_content_t **ptr)

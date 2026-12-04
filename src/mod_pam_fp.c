@@ -26,6 +26,7 @@
 
 #include "pam-config.h"
 #include "pam-module.h"
+#include "i18n.h"
 
 extern char *confdir;
 

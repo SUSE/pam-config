@@ -24,6 +24,7 @@
 #include <stdlib.h>
 
 #include "pam-config.h"
+#include "i18n.h"
 
 static int
 session_pred_ck_connector (config_content_t *cfg_content)

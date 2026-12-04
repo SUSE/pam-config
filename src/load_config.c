@@ -29,6 +29,7 @@
 
 #include "pam-config.h"
 #include "pam-module.h"
+#include "i18n.h"
 
 /* Load a configuration file. Try sysconfdir/pam.d/..., if that is not found, try
    path2/pam.d/..., if not found, try path3/pam.d/... */

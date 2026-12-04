@@ -26,9 +26,9 @@
 #include <getopt.h>
 #include <errno.h>
 
-#include <pam-config.h>
-
+#include "pam-config.h"
 #include "supported-modules.h"
+#include "i18n.h"
 
 int debug = 0;
 char *confdir = NULL;

@@ -8,17 +8,14 @@ jobs:
     container: registry.opensuse.org/opensuse/tumbleweed:latest
     steps:
     - name: Checkout repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
 
     - name: Install devel packages
       run: |
-        zypper ref
-        zypper --non-interactive in --no-recommends autoconf automake diffutils docbook-xsl-stylesheets gcc gettext-tools make valgrind libeconf-devel
+        zypper --non-interactive in --no-recommends meson docbook-xsl-stylesheets gcc gettext-tools libeconf-devel
 
-    - name: Setup configure
-      run: |
-        ./autogen.sh
-        ./configure
+    - name: Setup build directory
+      run: meson setup build --auto-features=enabled
 
     - name: Compile code
-      run: make
+      run: meson compile -C build

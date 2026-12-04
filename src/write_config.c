@@ -28,6 +28,7 @@
 #include <sys/stat.h>
 
 #include "pam-config.h"
+#include "i18n.h"
 
 #define DEF_MODE 0644
 

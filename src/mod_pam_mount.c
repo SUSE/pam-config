@@ -32,6 +32,7 @@
 
 #include "pam-config.h"
 #include "pam-module.h"
+#include "i18n.h"
 
 /* defined in pam-config.c */
 extern char *conf_auth_pc;

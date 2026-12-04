@@ -26,6 +26,7 @@
 
 #include "pam-config.h"
 #include "pam-module.h"
+#include "i18n.h"
 
 static int
 parse_config_exec (pam_module_t *this, char *args, write_type_t type)
